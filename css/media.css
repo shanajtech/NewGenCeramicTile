@@ -1,0 +1,266 @@
+/* // Extra large devices */
+@media (min-width: 1200px) { }
+
+/* // Large devices  */
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+    .bannertext a {
+        padding: 10px 63px;
+    }
+    .collectionitem h3 {
+        font-size: 19px;
+    }
+    .latestmain {
+        padding: 36px 0;
+    }
+}
+
+/* // Medium devices  */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .navbar-toggler{
+        background-color: white;
+    }
+    .nav-item a {
+        text-align: center;
+        background-color: #1F509A;
+        width: 25%;
+        margin: 0 auto;
+
+    }
+        .nav-item {
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        .bannertext h1 {
+            padding-top: 391px;
+        }.bannertext {
+            text-align: center;
+        }
+        .bannertext a {
+            margin-bottom: 35px;
+        }
+        .productsleft img {
+            margin-bottom: 20px;
+        }
+        .servicerighttext{
+            text-align: center;
+        }
+        .advicerighttext{
+            text-align: center;
+        }
+        .advicerighttext a {
+            margin-bottom: 20px;
+        }
+        .choosetext{
+            text-align: center;
+        }
+        .choosetext a {
+            margin-right: 552px;
+        }
+        .projecttwotoptext h3 {
+            text-align: center;
+        }
+        .projecttwoimg img {
+            margin-bottom: 20px;
+        }
+        .latestmain {
+            text-align: center;
+        }
+        .latestmain p {
+            padding: 0 123px;
+        }
+        .latestmainmiddlediv {
+            padding: 20px 103px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .lastfirst{
+            text-align: center;
+        }
+        .lastseceond {
+            text-align: center;
+            margin-top: 69px;
+        }
+
+ }
+
+/* // Small devices */
+@media (min-width: 576px) and (max-width: 767.98px) { 
+    .navbar-toggler{
+        background-color: white;
+    
+    }
+    .nav-item a {
+        text-align: center;
+        background-color: #1F509A;
+        width: 25%;
+        margin: 0 auto;
+
+    }
+        .nav-item {
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        .bannertext h1 {
+            padding-top: 391px;
+            font-size: 40px;
+        }
+        .bannertext p {
+            padding-right: 20px;
+        }
+        .collectionitem p {
+            padding: 0 75px;
+        }
+        .productsleft img {
+            margin-bottom: 20px;
+        }
+        .productsrighttop img {
+            margin-bottom: 20px;
+        }
+        .servicerighttext{
+            text-align: center;
+        }
+        .advicerighttext {
+            padding-left: 20px;
+            text-align: center;
+        }
+        .advicerighttext a {
+            margin-bottom: 20px;
+        }
+        .adviceleftimg img {
+            width: 90%;
+            padding-right: 0px;
+        }
+        .servicerighttext p {
+            padding-right: 0px;
+        }
+        .choosetext h3 {
+            padding-bottom: 10px;
+            text-align: center;
+            padding-top: 20px;
+        }
+        .projecttwotoptext h3 {
+            text-align: center;
+        }
+        .projecttwoimg img {
+            margin-bottom: 20px;
+        }
+        .latestmain h3 {
+            font-size: 25px;
+            margin-top: 21px;
+        }
+        .latestmain {
+            margin-bottom: 20px;
+        }
+        .latestmainmiddlediv {
+            margin-bottom: 20px;
+        }
+        .latestmainmiddlediv h3 {
+            font-size: 25px;
+        }
+        .lastfirst{
+            text-align: center;
+        }
+        .lastseceond{
+            text-align: center;
+        }
+        .lastseceond h3 {
+            margin-top: 40px;
+        }
+        .bannertext a {
+            margin-bottom: 20px;
+        }
+    .bannertext {
+        text-align: center;
+    }
+}
+
+/* // Extra small devices */
+@media (max-width: 575.98px) { 
+    .navbar-toggler{
+        background-color: white;
+    
+    }
+    .nav-item a {
+        text-align: center;
+        background-color: #1F509A;
+        width: 25%;
+        margin: 0 auto;
+
+    }
+        .nav-item {
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        .bannertext h1 {
+            padding-top: 391px;
+            font-size: 40px;
+        }
+        .bannertext p {
+            padding-right: 20px;
+        }
+        .collectionitem p {
+            padding: 0 75px;
+        }
+        .productsleft img {
+            margin-bottom: 20px;
+        }
+        .productsrighttop img {
+            margin-bottom: 20px;
+        }
+        .servicerighttext{
+            text-align: center;
+        }
+        .advicerighttext {
+            padding-left: 20px;
+            text-align: center;
+        }
+        .advicerighttext a {
+            margin-bottom: 20px;
+        }
+        .adviceleftimg img {
+            width: 90%;
+            padding-right: 0px;
+        }
+        .servicerighttext p {
+            padding-right: 0px;
+        }
+        .choosetext h3 {
+            padding-bottom: 10px;
+            text-align: center;
+            padding-top: 20px;
+        }
+        .projecttwotoptext h3 {
+            text-align: center;
+        }
+        .projecttwoimg img {
+            margin-bottom: 20px;
+        }
+        .latestmain h3 {
+            font-size: 25px;
+            margin-top: 21px;
+        }
+        .latestmain {
+            margin-bottom: 20px;
+        }
+        .latestmainmiddlediv {
+            margin-bottom: 20px;
+        }
+        .latestmainmiddlediv h3 {
+            font-size: 25px;
+        }
+        .lastfirst{
+            text-align: center;
+        }
+        .lastseceond{
+            text-align: center;
+        }
+        .lastseceond h3 {
+            margin-top: 40px;
+        }
+        .bannertext a {
+            margin-bottom: 20px;
+        }
+    .bannertext {
+        text-align: center;
+    }
+ }
